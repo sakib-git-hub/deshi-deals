@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deshi Deals/Home</title>
+    <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/daisyui@5"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#F8F8F8]">
+    <header class="bg-[#FBEDF4]">
+      <!-- logo-section -->
+      <section>
+        <div class="flex justify-center items-center mx-auto shadow p-2">
+          <img class="w-12" src="./assets/logo.png" alt="" />
+          <div>
+            <h1 class="text-3xl text-[#E71580]">
+              Deshi <span class="font-bold">Deals</span>
+            </h1>
+            <p class="text-[#797075]">Cheap Price , Best Quality</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- header-banner -->
+      <section class="mt-5 mx auto">
+        <h1 class="text-center text-[58px] font-bold pt-10">
+          Purchase TK 200 or above & get <br />
+          <span class="text-[#E71580]">20% off</span>
+        </h1>
+        <div class="flex gap-10 justify-center items-center">
+          <p>Use Promo Code</p>
+          <button class="btn btn-secondary w-45">SELL200</button>
+        </div>
+        <div class="relative top-15">
+          <img class="w-[45%] mx-auto" src="./assets/hero-bg.png" alt="" />
+        </div>
+      </section>
+    </header>
+
+    <main>
+        
+      <section class="mt-15 w-11/12 flex gap-8 justify-center mx-auto grid grid-cols-4 grid-rows-3">
+        
+       <div>
+        <h1 class="text-3xl font-medium text-center mb-3">Kitchen Ware</h1>
+         <div class=" col-span-3 gap-5 text-center space-y-5">
+           
+          <div class="card bg-base-100 w-80 shadow-sm">
+          
+            <figure>
+                
+              <img class="w-30"
+                src="./assets/kitchen-1.png"
+                alt="Wooden-Spoon"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Wooden Spoon</h3>
+             <p>Price: <span id="price-1"
+                class="price">60.00</span> TK</p>
+               <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button1">Buy Now</button>
+            </div>
+          </div>
+
+
+             <div class="card bg-base-100 w-80  shadow-sm">
+            <figure>
+              <img class="w-30"
+                src="./assets/kitchen-2.png"
+                alt="Vegetable-Cutter-Bord"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Vegetable Cutter Bord</h3>
+              <p>Price: <span id="price-2"
+                class="price">60.00</span> TK</p>
+            <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button2">Buy Now</button>
+            </div>
+          </div>
+
+           <div class="card bg-base-100 w-80  shadow-sm ">
+            <figure>
+              <img class="w-30"
+                src="./assets/kitchen-3.png"
+                alt="Cooking-pot"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Cooking Pot</h3>
+             <p>Price: <span id="price-3"
+                class="price">600.00</span> TK</p>
+               <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button3">Buy Now</button>
+              </div>
+            </div> 
+       </div>
+          </div>
+        </div>
+
+
+         <div>
+        <h1 class="text-3xl font-medium mb-3 text-center">Sport Swear</h1>
+         <div class=" col-span-3 gap-5 text-center space-y-5">
+           
+          <div class="card bg-base-100 w-80 shadow-sm">
+          
+            <figure>
+                
+              <img class="w-48"
+                src="./assets/sports-1.png"
+                alt="cap"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Cap</h3>
+             <p>Price: <span id="price-4"
+                class="price">20.00</span> TK</p>
+               <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button4">Buy Now</button>
+            </div>
+          </div>
+
+
+             <div class="card bg-base-100 w-80  shadow-sm">
+            <figure>
+              <img class="w-23"
+                src="./assets/sports-2.png"
+                alt="Wet-suit"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Wet Suit</h3>
+              <p>Price: <span id="price-5"
+                class="price">500.00</span> TK</p>
+            <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button5">Buy Now</button>
+            </div>
+          </div>
+
+           <div class="card bg-base-100 w-80  shadow-sm ">
+            <figure>
+              <img class="w-26"
+                src="./assets/sports-3.png"
+                alt="Shoes"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">shoes</h3>
+             <p>Price: <span id="price-6"
+                class="price">800.00</span> TK</p>
+               <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button6">Buy Now</button>
+              </div>
+            </div> 
+       </div>
+          </div>
+        </div>
+
+         <div>
+        <h1 class="text-3xl font-medium mb-3 text-center">Furniture</h1>
+         <div class=" col-span-3 gap-5 text-center space-y-5">
+           
+          <div class="card bg-base-100 w-80 shadow-sm">
+          
+            <figure>
+                
+              <img class="w-38"
+                src="./assets/furniture-1.png"
+                alt="Table"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Table</h3>
+             <p>Price: <span id="price-7"
+                class="price">550.00</span> TK</p>
+               <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button7">Buy Now</button>
+            </div>
+          </div>
+
+
+             <div class="card bg-base-100 w-80  shadow-sm">
+            <figure>
+              <img class="w-24"
+                src="./assets/furniture-2.png"
+                alt="Baby Chair"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Baby Chair</h3>
+              <p>Price: <span id="price-8"
+                class="price">250.00</span> TK</p>
+            <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button8">Buy Now</button>
+            </div>
+          </div>
+
+           <div class="card bg-base-100 w-80  shadow-sm ">
+            <figure>
+              <img class="w-32"
+                src="./assets/furniture-3.png"
+                alt="Single Sofa"
+              />
+            </figure>
+            <div class="card-body">
+              <p>⭐⭐⭐⭐⭐</p>
+              <h3 class="font-semibold text-lg">Single Sofa</h3>
+             <p>Price: <span id="price-9"
+                class="price">2500.00</span> TK</p>
+               <button class="btn bg-[#E527B2] text-white buy-button" id="buy-button9">Buy Now</button>
+              </div>
+            </div> 
+       </div>
+          </div>
+        </div>
+        
+    
+        <aside class="col-span-1 ">
+         <div class="bg-white p-6 rounded-lg">
+            <h1>Have coupon?</h1>
+            <div class="join">
+  <input class="input join-item" placeholder="Email" />
+  <button class="btn join-item rounded-r-full bg-[#E527B2] text-white out">Subscribe</button>
+</div>
+         </div>   
+         <div class="bg-white p-6 rounded-lg mt-5">
+            <div id="items">
+
+            </div>
+            <p>Quantity: <span id="quantity" class="quantity">0</span> pcs</p>
+            <p>Total: <span id="total-price" class="total-price">0</span> TK</p>
+             <button class="btn bg-[#E527B2] text-white w-full mt-3">Purchase</button>
+         </div>
+
+        </aside>
+      </section>
+
+
+
+     
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
